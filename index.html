@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ottoman Imperial Experience</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:Georgia, serif;
+background:black;
+color:#f5d27a;
+overflow-x:hidden;
+}
+
+/* BACKGROUND ANIMATION */
+
+.bg{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+z-index:-5;
+background-size:cover;
+background-position:center;
+animation:bgchange 40s infinite;
+filter:brightness(0.45);
+}
+
+@keyframes bgchange{
+
+0%{
+background-image:url('https://images.unsplash.com/photo-1548013146-72479768bada?q=80&w=1600');
+}
+
+25%{
+background-image:url('https://images.unsplash.com/photo-1524492412937-b28074a5d7da?q=80&w=1600');
+}
+
+50%{
+background-image:url('https://images.unsplash.com/photo-1512632578888-169bbbc64f33?q=80&w=1600');
+}
+
+75%{
+background-image:url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1600');
+}
+
+100%{
+background-image:url('https://images.unsplash.com/photo-1548013146-72479768bada?q=80&w=1600');
+}
+
+}
+
+/* DARK OVERLAY */
+
+.overlay{
+position:fixed;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.55);
+z-index:-4;
+}
+
+/* GOLD PARTICLES */
+
+.particles{
+position:fixed;
+width:100%;
+height:100%;
+overflow:hidden;
+z-index:-3;
+}
+
+.particles span{
+position:absolute;
+bottom:-100px;
+width:5px;
+height:5px;
+background:gold;
+border-radius:50%;
+opacity:0.7;
+animation:float linear infinite;
+}
+
+@keyframes float{
+0%{
+transform:translateY(0) scale(0);
+opacity:0;
+}
+50%{
+opacity:1;
+}
+100%{
+transform:translateY(-120vh) scale(1.5);
+opacity:0;
+}
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero-content{
+animation:fade 3s ease;
+}
+
+.hero h1{
+font-size:90px;
+text-shadow:0 0 25px gold;
+letter-spacing:4px;
+}
+
+.hero p{
+font-size:24px;
+max-width:900px;
+margin:auto;
+margin-top:30px;
+line-height:1.8;
+background:rgba(0,0,0,0.45);
+padding:20px;
+border-radius:20px;
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+/* SECTIONS */
+
+.section{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:60px 30px;
+}
+
+.card{
+background:rgba(0,0,0,0.55);
+border:1px solid rgba(255,215,0,0.5);
+padding:50px;
+max-width:1000px;
+border-radius:25px;
+backdrop-filter:blur(5px);
+box-shadow:0 0 30px rgba(255,215,0,0.25);
+animation:appear linear;
+animation-timeline:view();
+animation-range:entry 0% cover 40%;
+}
+
+@keyframes appear{
+from{
+opacity:0;
+transform:translateY(100px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.card h2{
+font-size:55px;
+margin-bottom:25px;
+text-shadow:0 0 10px gold;
+}
+
+.card p{
+font-size:22px;
+line-height:2;
+}
+
+/* MUSIC BUTTON */
+
+.music{
+position:fixed;
+bottom:25px;
+right:25px;
+z-index:100;
+}
+
+.music button{
+background:gold;
+color:black;
+padding:15px 30px;
+border:none;
+border-radius:40px;
+font-size:18px;
+font-weight:bold;
+cursor:pointer;
+box-shadow:0 0 20px gold;
+transition:0.3s;
+}
+
+.music button:hover{
+transform:scale(1.1);
+}
+
+/* FOOTER */
+
+footer{
+padding:40px;
+text-align:center;
+font-size:18px;
+background:rgba(0,0,0,0.6);
+border-top:1px solid gold;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="bg"></div>
+<div class="overlay"></div>
+
+<div class="particles">
+<span style="left:5%; animation-duration:15s;"></span>
+<span style="left:15%; animation-duration:20s;"></span>
+<span style="left:25%; animation-duration:18s;"></span>
+<span style="left:35%; animation-duration:14s;"></span>
+<span style="left:45%; animation-duration:22s;"></span>
+<span style="left:55%; animation-duration:16s;"></span>
+<span style="left:65%; animation-duration:19s;"></span>
+<span style="left:75%; animation-duration:13s;"></span>
+<span style="left:85%; animation-duration:24s;"></span>
+<span style="left:95%; animation-duration:17s;"></span>
+</div>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>OTTOMAN EMPIRE</h1>
+
+<p>
+A cinematic journey through the glory,
+traditions, architecture, military power,
+knowledge, royal courts and legacy
+of one of history’s greatest empires.
+</p>
+
+</div>
+
+</section>
+
+<!-- SECTION 1 -->
+
+<section class="section">
+
+<div class="card">
+
+<h2>The Rise of the Empire</h2>
+
+<p>
+From a small Anatolian principality founded by Osman I,
+the Ottoman Empire expanded across continents.
+Its armies, leadership and strategic brilliance transformed
+it into a global superpower that ruled for over six centuries.
+</p>
+
+</div>
+
+</section>
+
+<!-- SECTION 2 -->
+
+<section class="section">
+
+<div class="card">
+
+<h2>Imperial Palace Life</h2>
+
+<p>
+The Ottoman palaces reflected elegance, discipline,
+education, ceremony and imperial administration.
+Royal halls echoed with political discussions,
+poetry, diplomacy and the management of a vast empire.
+</p>
+
+</div>
+
+</section>
+
+<!-- SECTION 3 -->
+
+<section class="section">
+
+<div class="card">
+
+<h2>Sultan Suleiman Era</h2>
+
+<p>
+During the reign of Sultan Suleiman,
+the empire reached extraordinary heights
+in architecture, military power, law,
+science and literature.
+</p>
+
+</div>
+
+</section>
+
+<!-- SECTION 4 -->
+
+<section class="section">
+
+<div class="card">
+
+<h2>Architecture & Art</h2>
+
+<p>
+Magnificent mosques, gardens, libraries,
+bridges and palaces demonstrated Ottoman creativity.
+Calligraphy, tiles and domes became symbols
+of timeless imperial beauty.
+</p>
+
+</div>
+
+</section>
+
+<!-- SECTION 5 -->
+
+<section class="section">
+
+<div class="card">
+
+<h2>The Legacy</h2>
+
+<p>
+Even today, the Ottoman legacy survives
+through architecture, cuisine, language,
+culture and historical influence across
+Europe, Asia and the Middle East.
+</p>
+
+</div>
+
+</section>
+
+<footer>
+
+Created by Abdullah • Ottoman Imperial Experience
+
+</footer>
+
+<!-- MUSIC -->
+
+<div class="music">
+<button onclick="playMusic()">
+Play Royal Music
+</button>
+</div>
+
+<audio id="music" loop>
+
+<source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_6d9c7e0b4c.mp3?filename=oriental-meditation-110997.mp3" type="audio/mpeg">
+
+</audio>
+
+<script>
+
+function playMusic(){
+document.getElementById("music").play();
+}
+
+/* AUTO SCROLL CINEMATIC FEEL */
+
+let autoScroll = true;
+
+function cinematicScroll(){
+
+if(autoScroll){
+
+window.scrollBy({
+top:1,
+behavior:'smooth'
+});
+
+if((window.innerHeight + window.scrollY) >= document.body.offsetHeight){
+
+setTimeout(()=>{
+window.scrollTo({
+top:0,
+behavior:'smooth'
+});
+},4000);
+
+}
+
+}
+
+requestAnimationFrame(cinematicScroll);
+
+}
+
+cinematicScroll();
+
+</script>
+
+</body>
+</html>""
